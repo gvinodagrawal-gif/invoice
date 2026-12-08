@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Processing Tool (IPT)",
+  "description": "Advanced Indian Invoice OCR & Processing Tool compatible with Tally, Zoho, and Marg with automated GST validation, analytics dashboard, and multi-format exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
